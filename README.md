@@ -24,6 +24,15 @@ same session:
 3. **8–12s — the call to action.** FOLLOW @hammsyyh_ — your feed will
    thank you.
 
+Revision (C3, independent review): the handle is set smaller (96pt) on
+beats 1 and 3 so the trailing underscore sits well inside its backing
+box instead of tight at the right edge, "DAILY TAKES." is set smaller
+(108pt) for the same reason, and the beat-2 line "No jargon. No noise."
+now carries the same dark backing box as the other lines, so the teal
+text stays readable over the bright candlesticks behind it. The
+12-second runtime, 1080x1920 frame and three-beat structure are
+unchanged.
+
 ## The post text
 
 The exact text for the X post (also in `POST-TEXT.txt`, 190 characters):
